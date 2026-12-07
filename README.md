@@ -1,5 +1,5 @@
 # 📖 DevilDogTG's Knowledge Base
-lkahsdflkasfd;l--as;fln;lad
+Non
 ![Last 7 days](https://wakapi.dev/api/badge/DevilDogTG/DevilDogTG/interval:7_days?label=Last%207%20Days)
 
 A dual-purpose workspace combining a **local knowledge base** and a **public web blog**.
